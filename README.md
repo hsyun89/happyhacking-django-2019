@@ -1,29 +1,43 @@
-# Today I Learned
+# happyhacking-django-2019
 
-## [D01] 191021 INTRO
+해피해킹 부트캠프(2019.10.21~11.15, 20일)에서 Python, Flask, Django를 배우며 만든 실습 코드와 날짜별 기록입니다.
+마지막 주 아이디어톤에서 팀 사자매로 만든 의약품 주의사항 서비스가 [medignore](https://github.com/hsyun89/medignore)입니다.
+
+## 폴더
+
+| 폴더 | 내용 |
+|---|---|
+| `Day_02/`, `python/` | Python 기초(자료형, 함수, 클래스), 웹 스크래핑(코스피, 비트코인 시세) |
+| `Day_03/`, `Day_04/` | Flask 라우팅·템플릿, 텔레그램 챗봇 웹훅(ngrok), 로또·파파고 실습 |
+| `DJANGO_BASIC/` | Django 시작: 템플릿(DTL), GET/POST, 템플릿 상속 |
+| `DJANGO_BLOG/` | CRUD, 1:N 댓글, 이미지 업로드, 전생 직업 앱, 학생·영화 실습 |
+| `DJANGO_MOVIE/` | 1:N 실습: 장르·영화·평점 |
+| `MYFORM/` | Django Form, ModelForm |
+| `MODELRELATION/` | 1:N, M:N 관계(의사·환자·예약) |
+| `MOVIE_RATING/`, `PJT02/` | ModelForm, 1:N, 인증을 묶은 종합 실습(영화 평점) |
+
+## 날짜별 기록
+
+### [D01] 191021 INTRO
 - 해피해킹 소개
 - 교육 일정 안내
 - Python remind
 
-## [D02] 191022
+### [D02] 191022
 
 - python 자료형(list, dict) 실습
 - python 함수
 - python web scrapping
 - python class
 
-
-
-## [D03] 191023
+### [D03] 191023
 
 - Web Bootstrap
 - Flask 설치
 - Flask variable routing, render_template
 - Flask telegram request - response
 
-
-
-## [D04] 191024
+### [D04] 191024
 
 - Flask Chatbot request - response
 - Flask Chatbot Webhook / ngrok
@@ -33,29 +47,23 @@
 - Django DTL
 - Django TV type (lotto, artii) 실습
 
+### [D05] 191025 - 1차 아이디어톤
 
-
-## [D05] 191025 - 1차 아이디어톤
-
-## [D06] 191028
+### [D06] 191028
 
 - Django review
   - 가상환경 재설정
   - Django startproject
   - Django render / variable-routing
 
-
-
-## [D07] 191029
+### [D07] 191029
 
 - Django GET / POST
 - Django Template Namespace
 - Django Template Inheritance
   - Django Papago 번역 실습
 
-
-
-## [D08] 191030
+### [D08] 191030
 
 - Database(RDBMS)
 - ORM(Object-relational mapping)
@@ -63,64 +71,48 @@
 - Django Admin
 - Django CR
 
-
-
-## [D09] 191031
+### [D09] 191031
 
 - Django CRUD
 - Django RESTful (Create/Update)
 - Delete (POST)
 - Django CRUD 전생앱 실습
 
-
-
-## [D10] 191101
+### [D10] 191101
 
 -   Django CRUD  종합실습(Movie app)
 
-
-
-## [D11] 191104
+### [D11] 191104
 
 - Django 1:N Intro
   - comment_create
   - comment_delete
 
-
-
-## [D12] 191105
+### [D12] 191105
 
 - Django Static Image Upload
 - Django Media Image Upload
   - Resize Image Upload (Win7 OSError > Win10 or Mac recommend)
 
-
-
-## [D13] 191106
+### [D13] 191106
 
 - Django 1:N 실습(Genre/Movie/Score)
 - Favicon
 - Django Form
   - get_object_or_404
 
-
-
-## [D14] 191107
+### [D14] 191107
 
 - 2차 아이디어톤 준비
 
+### [D15] 191108 - 2차 아이디어톤
 
+- GoldenHour (실시간 응급실 가용병상 조회 서비스)
+- **사자매 (의약품 주의사항 정보 제공 서비스): 우리 팀** → [medignore](https://github.com/hsyun89/medignore)
+- Our Kitchen (공유주방 플랫폼)
+- 5인용 (집 밖은 위험해)
 
-## [D15] 191108 - 2차 아이디어톤
-
-- GoldenHour (실시간 응급실 가용병상 조회 서비스) - 최영선, 전지나, 오현경
-- 사자매 (의약품 주의사항 정보 제공 서비스) - 이영걸, 윤현수, 경현, 호유송
-- Our Kitchen (공유주방 플랫폼) - 이민우, 김소미, 강다영
-- 5인용 (집 밖은 위험해) - 설동재, 고예성, 박건호, 박찬우, 홍성재
-
-
-
-## [D16] 191111
+### [D16] 191111
 
 - Django 1:N 실습 풀이
 - Django form class review
@@ -128,17 +120,13 @@
   - request.resolver_match.url_name
   - bootstrap_form
 
-
-
-## [D17] 191112
+### [D17] 191112
 
 - Django ModelForm review
 - Django Authentication
   - Signup / Login / Logout / Quit
 
-
-
-## [D18] 191113
+### [D18] 191113
 
 - Webpage Designing(Bootstrap)
 - Django Authentication
@@ -146,9 +134,7 @@
   - template: auth_form
   - Model: article.user
 
-
-
-## [D19] 191114
+### [D19] 191114
 
 - Django Authentication
   - comment.user
@@ -156,8 +142,6 @@
   - 1:N (Article:Comment / User:Article / User:Comment)
   - M:N (User:Article[Like] / User:User[Following/Follower]) Logic
 
-
-
-## [D20] 191115
+### [D20] 191115
 
 - Django ModelForm, 1:N, Auth 종합실습(Movie / Rating)
