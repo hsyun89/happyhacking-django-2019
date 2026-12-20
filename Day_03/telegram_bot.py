@@ -37,7 +37,7 @@ def send():
 def webhook():
     #1. webhook을 통해 telegram에 보낸 요청 안에 있는 메시지를 가져와서
     url = f'{base}/bot{token}/setWebhook?url=https://7df8ca78.ngrok.io/{token}'
-    # https://api.telegram.org/bot810810149:AAHxEydh7DeiqdVlIr1kBmszimG64ng1D24/setWebhook?url=https://7df8ca78.ngrok.io/810810149:AAHxEydh7DeiqdVlIr1kBmszimG64ng1D24
+    # https://api.telegram.org/botYOUR_TELEGRAM_BOT_TOKEN/setWebhook?url=https://7df8ca78.ngrok.io/YOUR_TELEGRAM_BOT_TOKEN
     requests.get(url)
     #2. 그대로 전송
     res = request.get_json()

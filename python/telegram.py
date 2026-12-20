@@ -1,6 +1,6 @@
 import requests
 #url
-token='909866102:AAFrFgNXrVLzFhsQVxWFzGG0YMNuA3ySLEU'
+token='YOUR_TELEGRAM_BOT_TOKEN'
 base_url=f'https://api.telegram.org/bot{token}'
 #요청 내용
 chat_id=803482390
