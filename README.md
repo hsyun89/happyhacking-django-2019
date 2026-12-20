@@ -1,72 +1,72 @@
 # happyhacking-django-2019
 
-해피해킹 부트캠프(2019.10.21~11.15, 20일)에서 Python, Flask, Django를 배우며 만든 실습 코드와 날짜별 기록입니다.
-마지막 주 아이디어톤에서 팀 사자매로 만든 의약품 주의사항 서비스가 [medignore](https://github.com/hsyun89/medignore)입니다.
+Practice code and daily notes from the Happy Hacking bootcamp (2019.10.21–11.15, 20 days), where I learned Python, Flask and Django.
+In the final week's ideathon, our team Sajamae (사자매) built a drug warning service: [medignore](https://github.com/hsyun89/medignore).
 
-## 폴더
+## Folders
 
-| 폴더 | 내용 |
+| Folder | Contents |
 |---|---|
-| `Day_02/`, `python/` | Python 기초(자료형, 함수, 클래스), 웹 스크래핑(코스피, 비트코인 시세) |
-| `Day_03/`, `Day_04/` | Flask 라우팅·템플릿, 텔레그램 챗봇 웹훅(ngrok), 로또·파파고 실습 |
-| `DJANGO_BASIC/` | Django 시작: 템플릿(DTL), GET/POST, 템플릿 상속 |
-| `DJANGO_BLOG/` | CRUD, 1:N 댓글, 이미지 업로드, 전생 직업 앱, 학생·영화 실습 |
-| `DJANGO_MOVIE/` | 1:N 실습: 장르·영화·평점 |
+| `Day_02/`, `python/` | Python basics (data types, functions, classes), web scraping (KOSPI, Bitcoin prices) |
+| `Day_03/`, `Day_04/` | Flask routing and templates, Telegram chatbot webhook (ngrok), lotto and Papago exercises |
+| `DJANGO_BASIC/` | Getting started with Django: templates (DTL), GET/POST, template inheritance |
+| `DJANGO_BLOG/` | CRUD, 1:N comments, image upload, a "past life job" app, student and movie exercises |
+| `DJANGO_MOVIE/` | 1:N exercise: genres, movies, ratings |
 | `MYFORM/` | Django Form, ModelForm |
-| `MODELRELATION/` | 1:N, M:N 관계(의사·환자·예약) |
-| `MOVIE_RATING/`, `PJT02/` | ModelForm, 1:N, 인증을 묶은 종합 실습(영화 평점) |
+| `MODELRELATION/` | 1:N and M:N relations (doctors, patients, appointments) |
+| `MOVIE_RATING/`, `PJT02/` | Combined exercise with ModelForm, 1:N and authentication (movie ratings) |
 
-## 날짜별 기록
+## Daily log
 
 ### [D01] 191021 INTRO
-- 해피해킹 소개
-- 교육 일정 안내
-- Python remind
+- Introduction to Happy Hacking
+- Course schedule
+- Python refresher
 
 ### [D02] 191022
 
-- python 자료형(list, dict) 실습
-- python 함수
-- python web scrapping
-- python class
+- Python data types (list, dict)
+- Python functions
+- Python web scraping
+- Python classes
 
 ### [D03] 191023
 
 - Web Bootstrap
-- Flask 설치
+- Installing Flask
 - Flask variable routing, render_template
-- Flask telegram request - response
+- Flask Telegram request/response
 
 ### [D04] 191024
 
-- Flask Chatbot request - response
-- Flask Chatbot Webhook / ngrok
-- Flask (Lotto, Papago) 실습
-- Django Intro
+- Flask chatbot request/response
+- Flask chatbot webhook / ngrok
+- Flask exercises (lotto, Papago)
+- Django intro
 - Django startproject
 - Django DTL
-- Django TV type (lotto, artii) 실습
+- Django TV type exercises (lotto, artii)
 
-### [D05] 191025 - 1차 아이디어톤
+### [D05] 191025 - First ideathon
 
 ### [D06] 191028
 
 - Django review
-  - 가상환경 재설정
+  - Resetting the virtual environment
   - Django startproject
-  - Django render / variable-routing
+  - Django render / variable routing
 
 ### [D07] 191029
 
 - Django GET / POST
-- Django Template Namespace
-- Django Template Inheritance
-  - Django Papago 번역 실습
+- Django template namespace
+- Django template inheritance
+  - Django Papago translation exercise
 
 ### [D08] 191030
 
-- Database(RDBMS)
-- ORM(Object-relational mapping)
+- Databases (RDBMS)
+- ORM (object-relational mapping)
 - Django shell
 - Django Admin
 - Django CR
@@ -76,45 +76,45 @@
 - Django CRUD
 - Django RESTful (Create/Update)
 - Delete (POST)
-- Django CRUD 전생앱 실습
+- Django CRUD exercise: "past life job" app
 
 ### [D10] 191101
 
--   Django CRUD  종합실습(Movie app)
+- Django CRUD combined exercise (Movie app)
 
 ### [D11] 191104
 
-- Django 1:N Intro
+- Django 1:N intro
   - comment_create
   - comment_delete
 
 ### [D12] 191105
 
-- Django Static Image Upload
-- Django Media Image Upload
-  - Resize Image Upload (Win7 OSError > Win10 or Mac recommend)
+- Django static image upload
+- Django media image upload
+  - Resized image upload (OSError on Win7; Win10 or Mac recommended)
 
 ### [D13] 191106
 
-- Django 1:N 실습(Genre/Movie/Score)
+- Django 1:N exercise (Genre/Movie/Score)
 - Favicon
 - Django Form
   - get_object_or_404
 
 ### [D14] 191107
 
-- 2차 아이디어톤 준비
+- Preparing for the second ideathon
 
-### [D15] 191108 - 2차 아이디어톤
+### [D15] 191108 - Second ideathon
 
-- GoldenHour (실시간 응급실 가용병상 조회 서비스)
-- **사자매 (의약품 주의사항 정보 제공 서비스): 우리 팀** → [medignore](https://github.com/hsyun89/medignore)
-- Our Kitchen (공유주방 플랫폼)
-- 5인용 (집 밖은 위험해)
+- GoldenHour (real-time ER bed availability)
+- **Sajamae (drug warning information service): our team** → [medignore](https://github.com/hsyun89/medignore)
+- Our Kitchen (shared kitchen platform)
+- 5인용 ("It's dangerous outside")
 
 ### [D16] 191111
 
-- Django 1:N 실습 풀이
+- Walkthrough of the Django 1:N exercise
 - Django form class review
 - Django ModelForm
   - request.resolver_match.url_name
@@ -123,25 +123,25 @@
 ### [D17] 191112
 
 - Django ModelForm review
-- Django Authentication
-  - Signup / Login / Logout / Quit
+- Django authentication
+  - Sign-up / Login / Logout / Quit
 
 ### [D18] 191113
 
-- Webpage Designing(Bootstrap)
-- Django Authentication
+- Web page design (Bootstrap)
+- Django authentication
   - Edit / Password
   - template: auth_form
   - Model: article.user
 
 ### [D19] 191114
 
-- Django Authentication
+- Django authentication
   - comment.user
-- Django Model Relation
+- Django model relations
   - 1:N (Article:Comment / User:Article / User:Comment)
-  - M:N (User:Article[Like] / User:User[Following/Follower]) Logic
+  - M:N (User:Article [Like] / User:User [Following/Follower]) logic
 
 ### [D20] 191115
 
-- Django ModelForm, 1:N, Auth 종합실습(Movie / Rating)
+- Django ModelForm, 1:N, auth combined exercise (Movie / Rating)
